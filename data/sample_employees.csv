@@ -1,0 +1,4 @@
+employee_id,name,retirement_date,loss_reason
+A001,田中 太郎,2024-10-31,retirement
+A002,山田 花子,2024-11-15,resignation
+A003,佐藤 次郎,2024-12-01,contract_end
